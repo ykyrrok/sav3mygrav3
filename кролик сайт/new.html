@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEW</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #000000;
+      color: #222;
+    }
+    h1{
+      
+      color: rgb(0, 0, 0);
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    header {
+      background-color: #ffffff;
+      padding: 50px 20px 20px;
+      text-align: center;
+      position: relative;
+      cursor: pointer;
+      transition: 1s;
+
+    }
+    header:hover{
+      background-color: #000000;
+      color: #ffffff;
+    }
+
+
+    header h1 {
+      font-size: 66px;
+      margin: 0;
+      letter-spacing: 2px;
+      font-weight: normal;
+      color: #000;
+       transition: 1s;
+    }
+    header h1:hover{
+      color: white;
+    }
+
+    /* Легкий графический акцент */
+    header::after {
+      content: "";
+      display: block;
+      width: 100px;
+      height: 4px;
+      background-color: #000000;
+      margin: 20px auto 0;
+      border-radius: 2px;
+      box-shadow:2px 5px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: 0s;
+      }
+       header::after:hover{
+        color: #ffffff;
+background-color: #ffffff;
+       }
+    
+    .intro {
+      text-align: center;
+      padding: 20px;
+      font-size: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #555;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      font-weight: bold;
+      position: relative;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      height: 3px;
+      width: 50px;
+      background-color: #000;
+      margin-top: 10px;
+      border-radius: 1.5px;
+      color: white;
+    }
+
+    /* Карточки товаров */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .product img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .product-details {
+      padding: 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-name {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      line-height: 1.2;
+      color: #000000;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: 700;
+      color: #000000;
+      align-self: flex-end;
+    }
+
+    /* Кнопка для просмотра всех */
+    .btn {
+      display: inline-block;
+      margin: 40px auto 0;
+      padding: 14px 30px;
+      background-color: #000000;
+      color: #ffffff;
+      font-size:66px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition:  0.5s;
+    }
+
+    .btn:hover {
+      background-color: #ffffff;
+      color: black;
+    }
+    a{
+      font-size: 66px;
+       text-decoration: none;
+      color: rgb(0, 0, 0);
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      transition: 0.5s;
+    }
+    a:hover
+    {
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  
+  <a href="savemygrave.html">NEW</a>
+  <div class="intro"></div>
+</header>
+
+<div class="section">
+
+  <div class="product-grid">
+    <div class="product">
+      <img src="new1.jpg" alt="Новинка 1" />
+      <div class="product-details">
+        <div class="product-name">BP-01</div>
+        <div class="price">40$</div>
+      </div>
+    </div>
+    <div class="product">
+      <img src="new2.jpg" alt="Новинка 2" />
+      <div class="product-details">
+        <div class="product-name">BG-01</div>
+        <div class="price">40$</div>
+      </div>
+    </div>
+    <div class="product">
+      <img src="new3.jpg" alt="Новинка 3" />
+      <div class="product-details">
+        <div class="product-name">HD-10</div>
+        <div class="price">40$</div>
+      </div>
+    </div>
+    <div class="product">
+      <img src="new4.jpg" alt="Новинка 4" />
+      <div class="product-details">
+        <div class="product-name">PT-01</div>
+        <div class="price">40$</div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align: center;">
+    <a href="savemygrave.html" class="btn">MAIN</a>
+  </div>
+</div>
+
+</body>
+</html>

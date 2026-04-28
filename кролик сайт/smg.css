@@ -1,0 +1,306 @@
+body{
+margin:0;
+font-family: "Times New Roman", Times, serif;
+background:#ffffff;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #000000;
+}
+a{
+    color: white;
+    text-decoration: none;
+    
+}
+a:hover{
+     transform:scale(1.5);
+filter:brightness(90%);
+}
+nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color:#ffffff;
+    font-size: 34px;
+    margin-right: 30px;
+}
+nav a:hover{
+     transform:scale(1.5);
+filter:brightness(90%);
+}
+.logo{
+    
+    font-weight: bold;
+    color: #ffffff;
+     transition: 0.3s;
+     cursor: pointer;
+     font: 48px/1.5 Needleteeth_Creepy, cursive;
+}
+.logo:hover{
+  
+filter:brightness(50%);
+}
+#foto{
+    width: 100%;
+position: absolute;
+top: 0;
+left: 0;
+    align-items: center;   
+    justify-content: center;
+    filter: blur(px);
+
+}
+section{
+    width: 100%;
+    height: 100vh;
+    background: rgb(255, 255, 255);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buttons{
+    color: white;
+    z-index: 10;
+    position: relative;
+    font-size: 66px;
+    transition: all 0.45s;
+    transition: 0.3s;
+  
+   cursor: pointer;
+   
+   
+  letter-spacing:1px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+.buttons button{
+   width: 300px;
+  height: 180px;
+  border-radius: 50px;
+  
+  border: 5px solid rgba(255, 255, 255, 0.774);
+  color: white;
+  
+  font-size: 66px;
+  
+    
+    letter-spacing:1px;
+   
+  background: transparent;
+    transition: 0.5s;
+     cursor: pointer;
+  
+}
+.buttons button:hover{
+    transform: scale(1.05);
+    filter:brightness(50%);
+
+}
+.menu h1{
+    margin-bottom: 40px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.card{
+    
+    padding: 15px;
+    transition: 1s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card img{
+    width: 100%;
+    border-radius: 12px;
+}
+.card h3{
+    margin: 10px 0;
+}
+#vikamraz{
+    display: flex;
+    width: 99%;
+    height: 600px;
+       object-fit: cover;
+       align-items: center;
+    
+}
+.card{
+cursor:pointer;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 20px;
+}
+.image{
+overflow:hidden;
+background:#ddd;
+}
+.image img{
+width:100%;
+display:block;
+transition:0.4s ease;
+}
+.card:hover img{
+transform:scale(1.05);
+filter:brightness(90%);
+}
+.card p{
+margin-top:15px;
+font-size:20px;
+letter-spacing:2px;
+color:#333;
+}
+.hero{
+    background-color: #000000;
+    
+
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h1{
+    color: rgb(0, 0, 0);
+  margin-left: auto;
+    margin-right: auto;
+    width: 6em;
+
+font-size: 66px;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+
+}
+@font-face{
+    font-family:Needleteeth_Creepy;
+    font-size: medium;
+    src: url(fonts/Needleteeth_Creepy.ttf);
+}
+a{
+
+      font-size: 32px;
+
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      color: white;
+   
+}
+.order{
+   
+    
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.order a{
+    font-size: 66px;
+}
+.reserve{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#order-form {
+    background-color: #000000; 
+    border: 1px solid #ffffff; 
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    max-width: 1800px;
+    height: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+#order-form h2 {
+    margin-right: 66px;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff; 
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #ffffff; 
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 28px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ffffff; 
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #000000; 
+}
+
+form input:focus {
+    border-color: #333; 
+    outline: none;
+}
+
+form button {
+    background-color: #ffffff; 
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+
+form button:hover {
+    background-color: #333; 
+}
+#orderMessage {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #ffffff; 
+}
+
+#messageText {
+    font-weight: bold;
+    color: #ffffff; 
+    margin-left: 40px;
+}
+
+#orderMessage p {
+    color: rgb(255, 255, 255); 
+}
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #000; 
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #000000; 
+    background-color: #fff; 
+    appearance: none; 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer; 
+}
+
+form select:focus {
+    border-color: #333; 
+    outline: none;
+}
+
+
+form select::-ms-expand {
+    display: none;
+}
+
+form select::after {
+    content: '\25BC'; 
+    font-size: 1.2rem;
+    color: #333;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
